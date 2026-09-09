@@ -10,8 +10,8 @@ const CHAPTERS = [
   {
     id: 'prologue',
     progress: [0, 0.12],
-    title: 'The Ancient Chronicles',
-    subtitle: 'A SONG OF ICE AND FIRE',
+    title: 'The Ancient Chronicles ',
+    subtitle: 'A SONG OF ICE AND FIRE BY TAMIL KING',
     body: 'In the beginning, there were only the words of the Maesters — secrets sealed within ancient tomes, waiting for a hand brave enough to open them.',
     sigil: '✦',
   },
@@ -19,7 +19,7 @@ const CHAPTERS = [
     id: 'winterfell',
     progress: [0.12, 0.30],
     title: 'The North Remembers',
-    subtitle: 'HOUSE STARK — WINTERFELL',
+    subtitle: 'HOUSE STARK — WINTERFELL BY TAMIL KING',
     body: 'Winter is coming. Beyond the ancient walls, the cold whispers of the North carry stories older than the Wall itself.',
     sigil: '⚔',
   },
@@ -27,7 +27,7 @@ const CHAPTERS = [
     id: 'westeros',
     progress: [0.30, 0.52],
     title: 'The Seven Kingdoms',
-    subtitle: 'THE REALM OF WESTEROS',
+    subtitle: 'THE REALM OF WESTEROS BY TAMIL KING',
     body: 'From the Eyrie\'s clouded peaks to the red sands of Dorne — seven kingdoms, one throne, a thousand reasons to bleed.',
     sigil: '♜',
   },
@@ -35,7 +35,7 @@ const CHAPTERS = [
     id: 'kings-landing',
     progress: [0.52, 0.70],
     title: 'Where Crowns Are Won',
-    subtitle: 'KING\'S LANDING — THE CAPITAL',
+    subtitle: 'KING\'S LANDING — THE CAPITAL BY TAMIL KING',
     body: 'The city that swallows kings whole. Gold and treachery perfume the air. Every smile here conceals a blade.',
     sigil: '👑',
   },
@@ -43,7 +43,7 @@ const CHAPTERS = [
     id: 'swords',
     progress: [0.70, 0.87],
     title: 'A Thousand Blades',
-    subtitle: 'FORGED IN CONQUEST',
+    subtitle: 'FORGED IN CONQUEST BY TAMIL KING',
     body: 'One thousand swords, surrendered by enemies of Aegon the Conqueror. Melted. Reshaped. Made into something terrible and magnificent.',
     sigil: '⚒',
   },
@@ -51,7 +51,8 @@ const CHAPTERS = [
     id: 'throne',
     progress: [0.87, 1.0],
     title: 'The Iron Throne',
-    subtitle: 'WHEN YOU PLAY THE GAME OF THRONES',
+    title: 'TAMIL KING',
+    subtitle: 'WHEN YOU PLAY THE GAME OF THRONES BY TAMIL KING',
     body: 'You win — or you die.',
     sigil: '♔',
   },
@@ -234,7 +235,7 @@ const Hero = () => {
 
       {/* ── Loading overlay ── */}
       <div className={`got-loading ${videoReady ? 'hidden' : ''}`}>
-        <div className="got-loading-logo">Game of Thrones</div>
+        <div className="got-loading-logo">Game of Thrones By Tamil King</div>
         <div className="got-loading-sub">The Chronicles of Westeros</div>
         <div className="got-loading-bar-wrap">
           <div className="got-loading-bar-fill" />
@@ -278,7 +279,7 @@ const Hero = () => {
 
           {/* Nav */}
           <nav className="got-nav">
-            <div className="got-nav-logo">Game of Thrones</div>
+            <div className="got-nav-logo">I Created This Because This Game Of Thrones Inspired Me, By Tamil king</div>
             <ul className="got-nav-links">
               {['The World','Characters','Houses','History'].map(l => (
                 <li key={l}><a href="#0">{l}</a></li>

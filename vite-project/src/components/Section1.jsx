@@ -251,7 +251,7 @@ const Section1 = () => {
       {/* Section footer ornament */}
       <div className="section1-footer-ornament">
         <span className="footer-line" />
-        <span className="footer-sigil">⚔</span>
+        <span className="footer-sigil">⚔ By Tamil King ⚔</span>
         <span className="footer-line" />
       </div>
 
